@@ -8,7 +8,7 @@ An agent skill for [Claude Code](https://code.claude.com) and [OpenAI Codex](htt
 
 ![nk-post-kit demo: before and after](https://raw.githubusercontent.com/NickkkLian/nickkk-skills/main/gallery/nk-post-kit.gif)
 
-Part of [nickkk-skills](https://github.com/NickkkLian/nickkk-skills): 14 agent skills that work with numbers, check an agent's work, guard a repository, and write and present.
+Archived in December 2026 and no longer among the 8 agent skills of [nickkk-skills](https://github.com/NickkkLian/nickkk-skills), which work with numbers, check an agent's work, guard a repository, and write and present.
 
 ## Try it
 
