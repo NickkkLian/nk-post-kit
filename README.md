@@ -1,5 +1,7 @@
 # nk-post-kit
 
+> Archived in December 2026. In a small test, three runs with the skill and three without, Claude did this task as well without it. It still works, but gets no more updates.
+
 An agent skill for [Claude Code](https://code.claude.com) and [OpenAI Codex](https://developers.openai.com/codex). Turn a finished repository into six drafts a person publishes by hand (an X post, a build log, a video script, a vertical cut, a GIF script and a Chinese Xiaohongshu version), with every claim traced to a file or a real run.
 
 **What you get:** the six drafts with a sources file behind every claim, a before/after GIF drawn from a real run without screen recording, and preview cards that show each post with its character count before it goes out.
